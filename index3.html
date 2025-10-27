@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habilidades do Desenvolvedor Front-end</title>
+
+    <!-- Fonte futurista -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background: radial-gradient(circle at top, #0a192f, #000);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 30px;
+            color: #e0e7ff;
+        }
+
+        .infographic {
+            width: 100%;
+            max-width: 1100px;
+            background: #0d1b2a;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.15);
+            border: 1px solid rgba(0, 255, 255, 0.1);
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb, #3b82f6);
+            color: white;
+            padding: 50px 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            margin-top: 10px;
+        }
+
+        /* GRID */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .skill-card {
+            padding: 35px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 220px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.3s ease;
+        }
+
+        .skill-card:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+            transform: scale(1.02);
+        }
+
+        .skill-card:nth-child(odd) {
+            border-right: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .skill-icon img {
+            filter: drop-shadow(0 0 8px rgba(0, 255, 255, 0.4));
+            margin-right: 10px;
+        }
+
+        .skill-card h3 {
+            font-size: 1.5rem;
+            margin: 15px 0;
+            color: #60a5fa;
+        }
+
+        .skill-card p {
+            font-size: 1rem;
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        /* NOVA SEÇÃO */
+        .info-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            text-align: center;
+        }
+
+        .info-box {
+            padding: 40px 20px;
+            color: #fff;
+        }
+
+        .info-box:nth-child(1) {
+            background: linear-gradient(135deg, #0f172a, #1e40af);
+        }
+
+        .info-box:nth-child(2) {
+            background: linear-gradient(135deg, #1e1b4b, #6d28d9);
+        }
+
+        .info-box:nth-child(3) {
+            background: linear-gradient(135deg, #083344, #0d9488);
+        }
+
+        .info-box:nth-child(4) {
+            background: linear-gradient(135deg, #3f1d0b, #ea580c);
+        }
+
+        .info-box:nth-child(5) {
+            background: linear-gradient(135deg, #111827, #2563eb);
+        }
+
+        .info-box h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #7dd3fc;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-box p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #020617;
+            color: #94a3b8;
+            text-align: center;
+            padding: 25px;
+            font-size: 0.95rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        @media (max-width: 768px) {
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+
+            .skill-card:nth-child(odd) {
+                border-right: none;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="infographic">
+        <div class="header">
+            <h1>HABILIDADES DO DESENVOLVEDOR FRONT-END</h1>
+            <p>Conhecimentos essenciais e panorama atual da área</p>
+        </div>
+
+        <div class="skills-container">
+            <div class="skill-card html-css">
+                <div class="skill-icon">
+                    <img src="html5.svg" alt="HTML5" width="54">
+                    <img src="css.svg" alt="CSS3" width="54">
+                </div>
+                <h3>HTML & CSS</h3>
+                <p>Estruturam e estilizam a web — base de todo desenvolvimento front-end moderno.</p>
+            </div>
+
+            <div class="skill-card javascript">
+                <div class="skill-icon">
+                    <img src="javascript.svg" alt="JavaScript" width="54">
+                </div>
+                <h3>JAVASCRIPT</h3>
+                <p>Adiciona interatividade e lógica, sendo essencial em qualquer aplicação web.</p>
+            </div>
+
+            <div class="skill-card es6">
+                <div class="skill-icon">
+                    <img src="eslint.svg" alt="ES6" width="54">
+                </div>
+                <h3>ES6+</h3>
+                <p>Recursos modernos como módulos, classes e arrow functions otimizam o código.</p>
+            </div>
+
+            <div class="skill-card frameworks">
+                <div class="skill-icon">
+                    <img src="framework.svg" alt="Frameworks" width="54">
+                </div>
+                <h3>FRAMEWORKS & LIBS</h3>
+                <p>React, Vue e Tailwind aceleram o desenvolvimento e ampliam a produtividade.</p>
+            </div>
+
+            <div class="skill-card git">
+                <div class="skill-icon">
+                    <img src="git.svg" alt="GIT" width="54">
+                    <img src="github.svg" alt="GitHub" width="54">
+                </div>
+                <h3>GIT & GITHUB</h3>
+                <p>Controle de versão e colaboração em equipe com eficiência.</p>
+            </div>
+
+            <div class="skill-card responsive">
+                <div class="skill-icon">
+                    <img src="frontendmentor.svg" alt="Responsivo" width="54">
+                </div>
+                <h3>DESIGN RESPONSIVO</h3>
+                <p>Interfaces adaptáveis e otimizadas para todos os tamanhos de tela.</p>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <div class="info-box">
+                <h3>Campos de Atuação</h3>
+                <p>Desenvolvimento web, UX/UI, mobile e sistemas interativos.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Projeções Salariais</h3>
+                <p>Média de R$ 4.000 a R$ 12.000 conforme especialização e experiência.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Indicadores de Mercado</h3>
+                <p>Alta demanda e crescimento constante na área de tecnologia.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Nº de Profissões</h3>
+                <p>Mais de 30 especializações em áreas de desenvolvimento web.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Tendências</h3>
+                <p>IA aplicada, automação front-end e interfaces acessíveis.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Infográfico educativo — Tecnologias e panorama atual do desenvolvedor front-end</p>
+        </div>
+    </div>
+</body>
+
+</html>
